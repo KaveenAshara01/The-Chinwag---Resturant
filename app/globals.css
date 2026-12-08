@@ -66,3 +66,4 @@ footer{background:#f8ead7;color:#703f31;border-top:5px solid #df503d;padding:4re
 
 .shop-hero h1,.shop-hero h1 em{font-family:"Fraunces",Georgia,serif;font-weight:900;letter-spacing:-.035em}
 @media(max-width:800px){.editorial-header{height:72px;padding:0 5%}.editorial-logo .logo-art{width:112px;height:56px}.mobile-menu-button{min-width:44px;min-height:44px;padding:.65rem}}
+.highlight-two .highlight-photo{background-image:linear-gradient(0deg,#38231de0,transparent 75%),url('/images/highlight-evening.webp');background-position:center 58%}.highlight-three .highlight-photo{background-image:linear-gradient(0deg,#38231de0,transparent 75%),url('/images/highlight-restaurant.webp');background-position:center 48%}.highlight-four .highlight-photo{background-image:linear-gradient(0deg,#38231de8,transparent 75%),url('/images/highlight-instagram.webp');background-position:center 35%}
