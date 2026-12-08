@@ -53,6 +53,6 @@ export default async function Home() {
       <section className="feature-social"><div className="feature-copy reveal"><p className="eyebrow">A LITTLE MORE CHINWAG</p><h2>GOOD TIMES<br/><em>LIVE HERE.</em></h2><p>Find the plates, people and little moments that make a meal at The Chinwag. Follow along and join the conversation.</p><a className="feature-button" href="https://www.instagram.com/thechinwag.cmb/?hl=en" target="_blank" rel="noopener noreferrer">FOLLOW ON INSTAGRAM</a></div><a className="feature-photo feature-photo-two" href="https://www.instagram.com/thechinwag.cmb/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="See The Chinwag on Instagram"><span>@THECHINWAG.CMB</span></a></section>
       <Booking />
     </main>
-    <footer><a href="#top"><Logo /></a><p>GOOD FOOD. GOOD COMPANY.<br/>GOOD CONVERSATION.</p><div className="footer-links"><SocialLinks /><a href="/admin">STAFF</a></div><small>© {new Date().getFullYear()} THE CHINWAG</small></footer>
+    <footer><a href="#top"><Logo /></a><p>GOOD FOOD. GOOD COMPANY.<br/>GOOD CONVERSATION.</p><div className="footer-links"><SocialLinks /></div><small>© {new Date().getFullYear()} THE CHINWAG</small></footer>
   </>;
 }
